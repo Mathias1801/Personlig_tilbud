@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:02+01:00",
+  "generated_at": "2026-11-30T17:44+01:00",
   "products": [
     {
       "query": "pepsi max",
@@ -14,19 +14,19 @@
           "unit_base": "l",
           "store": "Løvbjerg",
           "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11415548",
+          "link": "https://www.tilbudsugen.dk/single/11415537",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         },
         {
           "query": "pepsi max",
-          "title": "Pepsi Max, Cola",
+          "title": "Pepsi Max Lemon, Cola",
           "size": "1 fl. af 1.50 ltr.",
           "price": 13.0,
           "unit_price": 8.67,
           "unit_base": "l",
           "store": "Dagli'Brugsen",
           "dates": "20.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11415997",
+          "link": "https://www.tilbudsugen.dk/single/11416064",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         },
         {
@@ -36,9 +36,9 @@
           "price": 79.95,
           "unit_price": 12.11,
           "unit_base": "l",
-          "store": "SPAR",
+          "store": "Meny",
           "dates": "01.11 - 30.11",
-          "link": "https://www.tilbudsugen.dk/single/11394762",
+          "link": "https://www.tilbudsugen.dk/single/11391008",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         }
       ]
@@ -78,9 +78,9 @@
           "price": 25.0,
           "unit_price": 25.0,
           "unit_base": "kg",
-          "store": "Dagli'Brugsen",
-          "dates": "20.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11416378",
+          "store": "Meny",
+          "dates": "27.11 - 03.12",
+          "link": "https://www.tilbudsugen.dk/single/11406879",
           "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
         }
       ]
@@ -152,7 +152,7 @@
           "unit_base": "kg",
           "store": "Dagli'Brugsen",
           "dates": "01.11 - 30.11",
-          "link": "https://www.tilbudsugen.dk/single/11398689",
+          "link": "https://www.tilbudsugen.dk/single/11416401",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         },
         {
@@ -162,9 +162,9 @@
           "price": 79.0,
           "unit_price": 65.83,
           "unit_base": "kg",
-          "store": "Kvickly",
+          "store": "SuperBrugsen",
           "dates": "01.11 - 30.11",
-          "link": "https://www.tilbudsugen.dk/single/11397998",
+          "link": "https://www.tilbudsugen.dk/single/11411426",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         }
       ]
@@ -301,14 +301,14 @@
       "offers": [
         {
           "query": "scoop",
-          "title": "Scoop, Colafantasi Læskedrik",
+          "title": "Scoop, Hindbærsmag Læskedrik",
           "size": "1 fl. af 0.50 ltr.",
           "price": 9.99,
           "unit_price": 19.98,
           "unit_base": "l",
           "store": "Løvbjerg",
           "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11416550",
+          "link": "https://www.tilbudsugen.dk/single/11416547",
           "search_link": "https://www.tilbudsugen.dk/offer/scoop"
         },
         {
@@ -353,9 +353,9 @@
           "price": 29.0,
           "unit_price": 2.9,
           "unit_base": "stk",
-          "store": "Kvickly",
+          "store": "SuperBrugsen",
           "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11419226",
+          "link": "https://www.tilbudsugen.dk/single/11417991",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         },
         {
@@ -365,9 +365,9 @@
           "price": 29.0,
           "unit_price": 2.9,
           "unit_base": "stk",
-          "store": "SuperBrugsen",
+          "store": "Kvickly",
           "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11417991",
+          "link": "https://www.tilbudsugen.dk/single/11419226",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         }
       ]
