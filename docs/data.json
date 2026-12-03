@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:38+01:00",
+  "generated_at": "2026-12-03T05:46+01:00",
   "products": [
     {
       "query": "pepsi max",
@@ -7,14 +7,26 @@
       "offers": [
         {
           "query": "pepsi max",
-          "title": "Pepsi Max, Cola 24 pk.",
+          "title": "Pepsi Max, Cola",
+          "size": "1 fl. af 1.50 ltr.",
+          "price": 8.0,
+          "unit_price": 5.33,
+          "unit_base": "l",
+          "store": "Lidl",
+          "dates": "03.12 - 05.12",
+          "link": "https://www.tilbudsugen.dk/single/11431754",
+          "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
+        },
+        {
+          "query": "pepsi max",
+          "title": "Pepsi Max Lime, Cola 24 pk.",
           "size": "24 fl. af 0.33 ltr.",
           "price": 64.99,
           "unit_price": 8.21,
           "unit_base": "l",
           "store": "Løvbjerg",
           "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11415548",
+          "link": "https://www.tilbudsugen.dk/single/11415558",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         },
         {
@@ -27,18 +39,6 @@
           "store": "Dagli'Brugsen",
           "dates": "20.11 - 03.12",
           "link": "https://www.tilbudsugen.dk/single/11416064",
-          "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
-        },
-        {
-          "query": "pepsi max",
-          "title": "Pepsi Max, Cola 12 pk.",
-          "size": "12 fl. af 0.33 ltr.",
-          "price": 49.0,
-          "unit_price": 12.37,
-          "unit_base": "l",
-          "store": "Føtex",
-          "dates": "01.12 - 31.12",
-          "link": "https://www.tilbudsugen.dk/single/11424210",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         }
       ]
@@ -66,9 +66,9 @@
           "price": 25.0,
           "unit_price": 25.0,
           "unit_base": "kg",
-          "store": "Dagli'Brugsen",
-          "dates": "20.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11416378",
+          "store": "Meny",
+          "dates": "27.11 - 03.12",
+          "link": "https://www.tilbudsugen.dk/single/11406879",
           "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
         },
         {
@@ -78,9 +78,9 @@
           "price": 25.0,
           "unit_price": 25.0,
           "unit_base": "kg",
-          "store": "Meny",
-          "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11406879",
+          "store": "Dagli'Brugsen",
+          "dates": "20.11 - 03.12",
+          "link": "https://www.tilbudsugen.dk/single/11416374",
           "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
         }
       ]
@@ -133,30 +133,6 @@
       "offers": [
         {
           "query": "kyllingebryst",
-          "title": "Kyllingebrystfilet",
-          "size": "1 pk. af 4 kg.",
-          "price": 199.0,
-          "unit_price": 49.75,
-          "unit_base": "kg",
-          "store": "Bilka",
-          "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11422020",
-          "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
-        },
-        {
-          "query": "kyllingebryst",
-          "title": "Rose, Kyllingebrystfilet",
-          "size": "1 ps. af 0.90 kg.",
-          "price": 49.99,
-          "unit_price": 55.54,
-          "unit_base": "kg",
-          "store": "Løvbjerg",
-          "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11416006",
-          "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
-        },
-        {
-          "query": "kyllingebryst",
           "title": "Madværket, Kyllingebrystfilet",
           "size": "1 bk. af 1 kg.",
           "price": 64.95,
@@ -165,6 +141,30 @@
           "store": "Lidl",
           "dates": "13.09 - 31.12",
           "link": "https://www.tilbudsugen.dk/single/11416763",
+          "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
+        },
+        {
+          "query": "kyllingebryst",
+          "title": "Danpo, Kyllingebrystfilet",
+          "size": "1 bk. af 2.40 kg.",
+          "price": 179.0,
+          "unit_price": 74.58,
+          "unit_base": "kg",
+          "store": "Bilka",
+          "dates": "27.11 - 03.12",
+          "link": "https://www.tilbudsugen.dk/single/11422015",
+          "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
+        },
+        {
+          "query": "kyllingebryst",
+          "title": "Rose, Kyllingebrystfilet",
+          "size": "1 bk. af 1 kg.",
+          "price": 75.0,
+          "unit_price": 75.0,
+          "unit_base": "kg",
+          "store": "SuperBrugsen",
+          "dates": "27.11 - 03.12",
+          "link": "https://www.tilbudsugen.dk/single/11417792",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         }
       ]
@@ -353,9 +353,9 @@
           "price": 29.0,
           "unit_price": 2.9,
           "unit_base": "stk",
-          "store": "Kvickly",
+          "store": "SuperBrugsen",
           "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11419226",
+          "link": "https://www.tilbudsugen.dk/single/11417991",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         },
         {
@@ -365,9 +365,9 @@
           "price": 29.0,
           "unit_price": 2.9,
           "unit_base": "stk",
-          "store": "SuperBrugsen",
+          "store": "Kvickly",
           "dates": "27.11 - 03.12",
-          "link": "https://www.tilbudsugen.dk/single/11417991",
+          "link": "https://www.tilbudsugen.dk/single/11419226",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         }
       ]
