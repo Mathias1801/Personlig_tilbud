@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:28+01:00",
+  "generated_at": "2026-12-09T19:46+01:00",
   "products": [
     {
       "query": "pepsi max",
@@ -24,9 +24,9 @@
           "price": 8.95,
           "unit_price": 5.97,
           "unit_base": "l",
-          "store": "Meny",
+          "store": "SPAR",
           "dates": "04.12 - 10.12",
-          "link": "https://www.tilbudsugen.dk/single/11420610",
+          "link": "https://www.tilbudsugen.dk/single/11431940",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         },
         {
@@ -36,9 +36,9 @@
           "price": 8.95,
           "unit_price": 5.97,
           "unit_base": "l",
-          "store": "SPAR",
+          "store": "Meny",
           "dates": "04.12 - 10.12",
-          "link": "https://www.tilbudsugen.dk/single/11431940",
+          "link": "https://www.tilbudsugen.dk/single/11420610",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         }
       ]
@@ -66,9 +66,9 @@
           "price": 20.0,
           "unit_price": 20.0,
           "unit_base": "kg",
-          "store": "Kvickly",
+          "store": "SuperBrugsen",
           "dates": "04.12 - 10.12",
-          "link": "https://www.tilbudsugen.dk/single/11432983",
+          "link": "https://www.tilbudsugen.dk/single/11432265",
           "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
         },
         {
@@ -78,9 +78,9 @@
           "price": 20.0,
           "unit_price": 20.0,
           "unit_base": "kg",
-          "store": "SuperBrugsen",
+          "store": "Kvickly",
           "dates": "04.12 - 10.12",
-          "link": "https://www.tilbudsugen.dk/single/11432265",
+          "link": "https://www.tilbudsugen.dk/single/11432983",
           "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
         }
       ]
@@ -162,9 +162,9 @@
           "price": 69.0,
           "unit_price": 69.0,
           "unit_base": "kg",
-          "store": "SuperBrugsen",
+          "store": "Kvickly",
           "dates": "04.12 - 10.12",
-          "link": "https://www.tilbudsugen.dk/single/11432644",
+          "link": "https://www.tilbudsugen.dk/single/11432939",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         }
       ]
@@ -222,9 +222,9 @@
           "price": 39.0,
           "unit_price": 39.0,
           "unit_base": "kg",
-          "store": "Lidl",
-          "dates": "06.12 - 12.12",
-          "link": "https://www.tilbudsugen.dk/single/11438578",
+          "store": "Netto",
+          "dates": "05.12 - 11.12",
+          "link": "https://www.tilbudsugen.dk/single/11434561",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
         },
         {
@@ -234,9 +234,9 @@
           "price": 39.0,
           "unit_price": 39.0,
           "unit_base": "kg",
-          "store": "Netto",
-          "dates": "05.12 - 11.12",
-          "link": "https://www.tilbudsugen.dk/single/11434561",
+          "store": "Lidl",
+          "dates": "06.12 - 12.12",
+          "link": "https://www.tilbudsugen.dk/single/11438578",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
         },
         {
@@ -290,7 +290,7 @@
           "unit_base": "kg",
           "store": "Føtex",
           "dates": "04.12 - 10.12",
-          "link": "https://www.tilbudsugen.dk/single/11437055",
+          "link": "https://www.tilbudsugen.dk/single/11437629",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
         }
       ]
@@ -329,8 +329,8 @@
           "unit_price": 14.98,
           "unit_base": "l",
           "store": "Lidl",
-          "dates": "06.12 - 12.12",
-          "link": "https://www.tilbudsugen.dk/single/11438686",
+          "dates": "13.09 - 31.12",
+          "link": "https://www.tilbudsugen.dk/single/11438161",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         },
         {
