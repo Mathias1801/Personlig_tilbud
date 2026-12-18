@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:59+01:00",
+  "generated_at": "2026-12-18T12:05+01:00",
   "products": [
     {
       "query": "pepsi max",
@@ -7,46 +7,58 @@
       "offers": [
         {
           "query": "pepsi max",
-          "title": "Pepsi Max Lime, Cola",
+          "title": "Pepsi Max, Cola",
           "size": "1 fl. af 1.50 ltr.",
-          "price": 7.95,
-          "unit_price": 5.3,
+          "price": 7.99,
+          "unit_price": 5.33,
           "unit_base": "l",
-          "store": "SuperBrugsen",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11439594",
-          "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
-        },
-        {
-          "query": "pepsi max",
-          "title": "Pepsi Max Lime, Cola",
-          "size": "1 fl. af 1.50 ltr.",
-          "price": 7.95,
-          "unit_price": 5.3,
-          "unit_base": "l",
-          "store": "Kvickly",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11440161",
+          "store": "Løvbjerg",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11449310",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         },
         {
           "query": "pepsi max",
           "title": "Pepsi Max, Cola",
           "size": "1 fl. af 1.50 ltr.",
-          "price": 9.0,
-          "unit_price": 6.0,
+          "price": 10.0,
+          "unit_price": 6.67,
           "unit_base": "l",
-          "store": "Bilka",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11442066",
+          "store": "SuperBrugsen",
+          "dates": "18.12 - 24.12",
+          "link": "https://www.tilbudsugen.dk/single/11446883",
+          "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
+        },
+        {
+          "query": "pepsi max",
+          "title": "Pepsi Max, Cola",
+          "size": "1 fl. af 1.50 ltr.",
+          "price": 10.0,
+          "unit_price": 6.67,
+          "unit_base": "l",
+          "store": "Føtex",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11453649",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         }
       ]
     },
     {
       "query": "cheasy vanilje skyr",
-      "count": 2,
+      "count": 3,
       "offers": [
+        {
+          "query": "cheasy vanilje skyr",
+          "title": "Cheasy, Vanilje Skyr",
+          "size": "1 bg. af 1 kg.",
+          "price": 18.99,
+          "unit_price": 18.99,
+          "unit_base": "kg",
+          "store": "Løvbjerg",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11449322",
+          "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
+        },
         {
           "query": "cheasy vanilje skyr",
           "title": "Cheasy, Vanilje Skyr",
@@ -66,9 +78,9 @@
           "price": 24.0,
           "unit_price": 24.0,
           "unit_base": "kg",
-          "store": "Bilka",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11442491",
+          "store": "Føtex",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11454228",
           "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
         }
       ]
@@ -92,25 +104,25 @@
         {
           "query": "dun-let",
           "title": "Dun-let, Skyllemiddel",
-          "size": "1 stk. af 0.85 ltr.",
-          "price": 18.0,
-          "unit_price": 21.18,
+          "size": "1 stk. af 1 ltr.",
+          "price": 24.99,
+          "unit_price": 24.99,
           "unit_base": "l",
-          "store": "Bilka",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11442634",
+          "store": "Løvbjerg",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11449739",
           "search_link": "https://www.tilbudsugen.dk/offer/dun-let"
         },
         {
           "query": "dun-let",
           "title": "Dun-let, Skyllemiddel",
-          "size": "1 stk. af 1 ltr.",
-          "price": 22.0,
-          "unit_price": 22.0,
+          "size": "1 stk. af 1.20 ltr.",
+          "price": 32.0,
+          "unit_price": 26.67,
           "unit_base": "l",
-          "store": "Meny",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11441578",
+          "store": "Føtex",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11454543",
           "search_link": "https://www.tilbudsugen.dk/offer/dun-let"
         }
       ]
@@ -122,13 +134,13 @@
         {
           "query": "kyllingebryst",
           "title": "Rose, Kyllingebrystfilet",
-          "size": "1 ps. af 2 kg.",
-          "price": 99.99,
-          "unit_price": 50.0,
+          "size": "1 ps. af 0.90 kg.",
+          "price": 49.99,
+          "unit_price": 55.54,
           "unit_base": "kg",
           "store": "Løvbjerg",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11441392",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11449521",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         },
         {
@@ -140,7 +152,7 @@
           "unit_base": "kg",
           "store": "REMA 1000",
           "dates": "13.12 - 19.12",
-          "link": "https://www.tilbudsugen.dk/single/11445610",
+          "link": "https://www.tilbudsugen.dk/single/11452109",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         },
         {
@@ -193,8 +205,8 @@
           "unit_price": 67.86,
           "unit_base": "kg",
           "store": "Bilka",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11442125",
+          "dates": "18.12 - 24.12",
+          "link": "https://www.tilbudsugen.dk/single/11452941",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingeoverlår"
         }
       ]
@@ -205,26 +217,14 @@
       "offers": [
         {
           "query": "hakket kylling",
-          "title": "Rose, Hakket kylling 7-10%",
-          "size": "1 bk. af 1 kg.",
-          "price": 39.0,
-          "unit_price": 39.0,
-          "unit_base": "kg",
-          "store": "Bilka",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11442126",
-          "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
-        },
-        {
-          "query": "hakket kylling",
           "title": "Rema 1000, Hakket kylling 4-7%",
           "size": "1 bk. af 0.40 kg.",
           "price": 20.0,
           "unit_price": 50.0,
           "unit_base": "kg",
           "store": "REMA 1000",
-          "dates": "13.12 - 19.12",
-          "link": "https://www.tilbudsugen.dk/single/11445617",
+          "dates": "17.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11447483",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
         },
         {
@@ -237,6 +237,18 @@
           "store": "Netto",
           "dates": "12.12 - 18.12",
           "link": "https://www.tilbudsugen.dk/single/11445628",
+          "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
+        },
+        {
+          "query": "hakket kylling",
+          "title": "Madværket, Hakket kylling 3-7%",
+          "size": "1 pk. af 0.40 kg.",
+          "price": 29.95,
+          "unit_price": 74.88,
+          "unit_base": "kg",
+          "store": "Lidl",
+          "dates": "13.09 - 31.12",
+          "link": "https://www.tilbudsugen.dk/single/11438171",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
         }
       ]
@@ -254,7 +266,7 @@
           "unit_base": "kg",
           "store": "REMA 1000",
           "dates": "13.12 - 19.12",
-          "link": "https://www.tilbudsugen.dk/single/11445630",
+          "link": "https://www.tilbudsugen.dk/single/11452264",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
         },
         {
@@ -271,35 +283,22 @@
         },
         {
           "query": "hakket oksekød",
-          "title": "Hakket oksekød 4-7%",
-          "size": "1 bk. af 0.60 kg.",
-          "price": 49.0,
-          "unit_price": 81.67,
+          "title": "Hakket oksekød 8-12%",
+          "size": "1 bk. af 0.75 kg.",
+          "price": 59.0,
+          "unit_price": 78.67,
           "unit_base": "kg",
-          "store": "Føtex",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11444136",
+          "store": "Bilka",
+          "dates": "18.12 - 24.12",
+          "link": "https://www.tilbudsugen.dk/single/11452914",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
         }
       ]
     },
     {
       "query": "scoop",
-      "count": 1,
-      "offers": [
-        {
-          "query": "scoop",
-          "title": "Scoop, Colafantasi Læskedrik",
-          "size": "1 fl. af 0.50 ltr.",
-          "price": 8.0,
-          "unit_price": 16.0,
-          "unit_base": "l",
-          "store": "SPAR",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11446151",
-          "search_link": "https://www.tilbudsugen.dk/offer/scoop"
-        }
-      ]
+      "count": 0,
+      "offers": []
     },
     {
       "query": "sun lolly",
@@ -312,38 +311,38 @@
       "offers": [
         {
           "query": "vaskemiddel",
-          "title": "Änglamark, Vaskemiddel-tabs",
-          "size": "1 pk. af 40 stk.",
-          "price": 34.0,
-          "unit_price": 0.85,
+          "title": "A+, Vaskemiddel-tabs",
+          "size": "1 pk. af 10 stk.",
+          "price": 27.99,
+          "unit_price": 2.8,
           "unit_base": "stk",
-          "store": "SuperBrugsen",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11439940",
-          "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
-        },
-        {
-          "query": "vaskemiddel",
-          "title": "Änglamark, Vaskemiddel-tabs",
-          "size": "1 pk. af 40 stk.",
-          "price": 34.0,
-          "unit_price": 0.85,
-          "unit_base": "stk",
-          "store": "Kvickly",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11440344",
+          "store": "Løvbjerg",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11449753",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         },
         {
           "query": "vaskemiddel",
           "title": "A+, Vaskemiddel-tabs",
-          "size": "1 pk. af 20 stk.",
-          "price": 47.0,
-          "unit_price": 2.35,
+          "size": "1 pk. af 10 stk.",
+          "price": 29.0,
+          "unit_price": 2.9,
           "unit_base": "stk",
-          "store": "Bilka",
-          "dates": "11.12 - 17.12",
-          "link": "https://www.tilbudsugen.dk/single/11442257",
+          "store": "Kvickly",
+          "dates": "18.12 - 24.12",
+          "link": "https://www.tilbudsugen.dk/single/11449031",
+          "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
+        },
+        {
+          "query": "vaskemiddel",
+          "title": "A+, Vaskemiddel-tabs",
+          "size": "1 pk. af 10 stk.",
+          "price": 29.0,
+          "unit_price": 2.9,
+          "unit_base": "stk",
+          "store": "SuperBrugsen",
+          "dates": "18.12 - 24.12",
+          "link": "https://www.tilbudsugen.dk/single/11448241",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         }
       ]
