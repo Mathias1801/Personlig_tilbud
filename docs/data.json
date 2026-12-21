@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:05+01:00",
+  "generated_at": "2026-12-21T13:49+01:00",
   "products": [
     {
       "query": "pepsi max",
@@ -19,33 +19,33 @@
         },
         {
           "query": "pepsi max",
-          "title": "Pepsi Max, Cola",
+          "title": "Pepsi Max Lemon, Cola",
           "size": "1 fl. af 1.50 ltr.",
           "price": 10.0,
           "unit_price": 6.67,
           "unit_base": "l",
           "store": "SuperBrugsen",
           "dates": "18.12 - 24.12",
-          "link": "https://www.tilbudsugen.dk/single/11446883",
+          "link": "https://www.tilbudsugen.dk/single/11446885",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         },
         {
           "query": "pepsi max",
-          "title": "Pepsi Max, Cola",
+          "title": "Pepsi Max Lime, Cola",
           "size": "1 fl. af 1.50 ltr.",
           "price": 10.0,
           "unit_price": 6.67,
           "unit_base": "l",
-          "store": "Føtex",
-          "dates": "18.12 - 23.12",
-          "link": "https://www.tilbudsugen.dk/single/11453649",
+          "store": "Kvickly",
+          "dates": "18.12 - 24.12",
+          "link": "https://www.tilbudsugen.dk/single/11449062",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         }
       ]
     },
     {
       "query": "cheasy vanilje skyr",
-      "count": 3,
+      "count": 2,
       "offers": [
         {
           "query": "cheasy vanilje skyr",
@@ -57,18 +57,6 @@
           "store": "Løvbjerg",
           "dates": "18.12 - 23.12",
           "link": "https://www.tilbudsugen.dk/single/11449322",
-          "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
-        },
-        {
-          "query": "cheasy vanilje skyr",
-          "title": "Cheasy, Vanilje Skyr",
-          "size": "1 bg. af 1 kg.",
-          "price": 22.0,
-          "unit_price": 22.0,
-          "unit_base": "kg",
-          "store": "Netto",
-          "dates": "12.12 - 18.12",
-          "link": "https://www.tilbudsugen.dk/single/11445673",
           "search_link": "https://www.tilbudsugen.dk/offer/cheasy+vanilje+skyr"
         },
         {
@@ -92,18 +80,6 @@
         {
           "query": "dun-let",
           "title": "Dun-let, Skyllemiddel",
-          "size": "1 stk. af 2 ltr.",
-          "price": 40.0,
-          "unit_price": 20.0,
-          "unit_base": "l",
-          "store": "Netto",
-          "dates": "12.12 - 18.12",
-          "link": "https://www.tilbudsugen.dk/single/11445842",
-          "search_link": "https://www.tilbudsugen.dk/offer/dun-let"
-        },
-        {
-          "query": "dun-let",
-          "title": "Dun-let, Skyllemiddel",
           "size": "1 stk. af 1 ltr.",
           "price": 24.99,
           "unit_price": 24.99,
@@ -124,6 +100,18 @@
           "dates": "18.12 - 23.12",
           "link": "https://www.tilbudsugen.dk/single/11454543",
           "search_link": "https://www.tilbudsugen.dk/offer/dun-let"
+        },
+        {
+          "query": "bamseline",
+          "title": "Bamseline, Skyllemiddel",
+          "size": "1 stk. af 0.93 ltr.",
+          "price": 25.0,
+          "unit_price": 27.03,
+          "unit_base": "l",
+          "store": "Bilka",
+          "dates": "18.12 - 24.12",
+          "link": "https://www.tilbudsugen.dk/single/11453356",
+          "search_link": "https://www.tilbudsugen.dk/offer/bamseline"
         }
       ]
     },
@@ -145,56 +133,44 @@
         },
         {
           "query": "kyllingebryst",
-          "title": "Rema 1000, Kyllingebrystfilet",
-          "size": "1 bk. af 0.45 kg.",
-          "price": 29.0,
-          "unit_price": 64.44,
+          "title": "Rose, Kyllingebrystfilet",
+          "size": "1 bk. af 0.80 kg.",
+          "price": 49.0,
+          "unit_price": 61.25,
           "unit_base": "kg",
-          "store": "REMA 1000",
-          "dates": "13.12 - 19.12",
-          "link": "https://www.tilbudsugen.dk/single/11452109",
+          "store": "Lidl",
+          "dates": "20.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11456757",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         },
         {
           "query": "kyllingebryst",
-          "title": "Madværket, Kyllingebrystfilet",
-          "size": "1 bk. af 1 kg.",
-          "price": 64.95,
-          "unit_price": 64.95,
+          "title": "Danpo, Kyllingebrystfilet",
+          "size": "1 bk. af 2.40 kg.",
+          "price": 179.0,
+          "unit_price": 74.58,
           "unit_base": "kg",
-          "store": "Lidl",
-          "dates": "13.09 - 31.12",
-          "link": "https://www.tilbudsugen.dk/single/11438173",
+          "store": "Bilka",
+          "dates": "18.12 - 24.12",
+          "link": "https://www.tilbudsugen.dk/single/11452942",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         }
       ]
     },
     {
       "query": "kyllingeoverlår",
-      "count": 3,
+      "count": 2,
       "offers": [
         {
           "query": "kyllingeoverlår",
-          "title": "Rose, Kyllingeoverlår",
-          "size": "1 bk. af 0.60 kg.",
-          "price": 20.0,
-          "unit_price": 33.33,
+          "title": "Madværket, Kyllingeoverlår",
+          "size": "1 bk. af 0.80 kg.",
+          "price": 29.95,
+          "unit_price": 37.44,
           "unit_base": "kg",
           "store": "Lidl",
-          "dates": "13.12 - 19.12",
-          "link": "https://www.tilbudsugen.dk/single/11452331",
-          "search_link": "https://www.tilbudsugen.dk/offer/kyllingeoverlår"
-        },
-        {
-          "query": "kyllingeoverlår",
-          "title": "Kyllingeoverlår",
-          "size": "1 bk. af 0.40 kg.",
-          "price": 25.0,
-          "unit_price": 62.5,
-          "unit_base": "kg",
-          "store": "Netto",
-          "dates": "12.12 - 18.12",
-          "link": "https://www.tilbudsugen.dk/single/11445601",
+          "dates": "13.09 - 31.12",
+          "link": "https://www.tilbudsugen.dk/single/11438477",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingeoverlår"
         },
         {
@@ -213,8 +189,20 @@
     },
     {
       "query": "hakket kylling",
-      "count": 3,
+      "count": 2,
       "offers": [
+        {
+          "query": "hakket kylling",
+          "title": "Rose, Hakket kylling 7-10%",
+          "size": "1 bk. af 1 kg.",
+          "price": 49.0,
+          "unit_price": 49.0,
+          "unit_base": "kg",
+          "store": "Lidl",
+          "dates": "20.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11456759",
+          "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
+        },
         {
           "query": "hakket kylling",
           "title": "Rema 1000, Hakket kylling 4-7%",
@@ -226,30 +214,6 @@
           "dates": "17.12 - 23.12",
           "link": "https://www.tilbudsugen.dk/single/11447483",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
-        },
-        {
-          "query": "hakket kylling",
-          "title": "Rose, Hakket kylling 7-10%",
-          "size": "1 bk. af 0.80 kg.",
-          "price": 49.0,
-          "unit_price": 61.25,
-          "unit_base": "kg",
-          "store": "Netto",
-          "dates": "12.12 - 18.12",
-          "link": "https://www.tilbudsugen.dk/single/11445628",
-          "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
-        },
-        {
-          "query": "hakket kylling",
-          "title": "Madværket, Hakket kylling 3-7%",
-          "size": "1 pk. af 0.40 kg.",
-          "price": 29.95,
-          "unit_price": 74.88,
-          "unit_base": "kg",
-          "store": "Lidl",
-          "dates": "13.09 - 31.12",
-          "link": "https://www.tilbudsugen.dk/single/11438171",
-          "search_link": "https://www.tilbudsugen.dk/offer/hakket+kylling"
         }
       ]
     },
@@ -257,30 +221,6 @@
       "query": "hakket oksekød",
       "count": 3,
       "offers": [
-        {
-          "query": "hakket oksekød",
-          "title": "Rema 1000, Hakket oksekød 15-18%",
-          "size": "1 bk. af 0.40 kg.",
-          "price": 29.0,
-          "unit_price": 72.5,
-          "unit_base": "kg",
-          "store": "REMA 1000",
-          "dates": "13.12 - 19.12",
-          "link": "https://www.tilbudsugen.dk/single/11452264",
-          "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
-        },
-        {
-          "query": "hakket oksekød",
-          "title": "Netto, Hakket oksekød 8-12%",
-          "size": "1 ps. af 0.40 kg.",
-          "price": 30.0,
-          "unit_price": 75.0,
-          "unit_base": "kg",
-          "store": "Netto",
-          "dates": "12.12 - 18.12",
-          "link": "https://www.tilbudsugen.dk/single/11445620",
-          "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
-        },
         {
           "query": "hakket oksekød",
           "title": "Hakket oksekød 8-12%",
@@ -291,6 +231,30 @@
           "store": "Bilka",
           "dates": "18.12 - 24.12",
           "link": "https://www.tilbudsugen.dk/single/11452914",
+          "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
+        },
+        {
+          "query": "hakket oksekød",
+          "title": "Hakket oksekød 4-7%",
+          "size": "1 bk. af 0.60 kg.",
+          "price": 49.0,
+          "unit_price": 81.67,
+          "unit_base": "kg",
+          "store": "Føtex",
+          "dates": "18.12 - 23.12",
+          "link": "https://www.tilbudsugen.dk/single/11453698",
+          "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
+        },
+        {
+          "query": "hakket oksekød",
+          "title": "Madværket, Hakket oksekød 14-18%",
+          "size": "1 pk. af 0.80 kg.",
+          "price": 72.95,
+          "unit_price": 91.19,
+          "unit_base": "kg",
+          "store": "Lidl",
+          "dates": "13.09 - 31.12",
+          "link": "https://www.tilbudsugen.dk/single/11438182",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
         }
       ]
@@ -328,9 +292,9 @@
           "price": 29.0,
           "unit_price": 2.9,
           "unit_base": "stk",
-          "store": "Kvickly",
+          "store": "SuperBrugsen",
           "dates": "18.12 - 24.12",
-          "link": "https://www.tilbudsugen.dk/single/11449031",
+          "link": "https://www.tilbudsugen.dk/single/11448241",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         },
         {
@@ -340,9 +304,9 @@
           "price": 29.0,
           "unit_price": 2.9,
           "unit_base": "stk",
-          "store": "SuperBrugsen",
+          "store": "Kvickly",
           "dates": "18.12 - 24.12",
-          "link": "https://www.tilbudsugen.dk/single/11448241",
+          "link": "https://www.tilbudsugen.dk/single/11449031",
           "search_link": "https://www.tilbudsugen.dk/offer/vaskemiddel"
         }
       ]
