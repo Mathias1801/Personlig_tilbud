@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:24+01:00",
+  "generated_at": "2026-12-30T13:40+01:00",
   "products": [
     {
       "query": "pepsi max",
@@ -7,14 +7,26 @@
       "offers": [
         {
           "query": "pepsi max",
-          "title": "Pepsi Max Lemon, Cola",
+          "title": "Pepsi Max, Cola",
           "size": "1 fl. af 1.50 ltr.",
           "price": 8.0,
           "unit_price": 5.33,
           "unit_base": "l",
           "store": "Lidl",
           "dates": "27.12 - 31.12",
-          "link": "https://www.tilbudsugen.dk/single/11462161",
+          "link": "https://www.tilbudsugen.dk/single/11462160",
+          "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
+        },
+        {
+          "query": "pepsi max",
+          "title": "Pepsi Max, Cola",
+          "size": "1 fl. af 1.50 ltr.",
+          "price": 8.0,
+          "unit_price": 5.33,
+          "unit_base": "l",
+          "store": "REMA 1000",
+          "dates": "27.12 - 31.12",
+          "link": "https://www.tilbudsugen.dk/single/11460760",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         },
         {
@@ -27,18 +39,6 @@
           "store": "Bilka",
           "dates": "25.12 - 31.12",
           "link": "https://www.tilbudsugen.dk/single/11464187",
-          "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
-        },
-        {
-          "query": "pepsi max",
-          "title": "Pepsi Max Lime, Cola",
-          "size": "1 fl. af 1.50 ltr.",
-          "price": 8.0,
-          "unit_price": 5.33,
-          "unit_base": "l",
-          "store": "REMA 1000",
-          "dates": "27.12 - 31.12",
-          "link": "https://www.tilbudsugen.dk/single/11460764",
           "search_link": "https://www.tilbudsugen.dk/offer/pepsi+max"
         }
       ]
@@ -121,18 +121,6 @@
       "offers": [
         {
           "query": "kyllingebryst",
-          "title": "Kyllingebrystfilet",
-          "size": "1 pk. af 4 kg.",
-          "price": 249.0,
-          "unit_price": 62.25,
-          "unit_base": "kg",
-          "store": "Bilka",
-          "dates": "25.12 - 31.12",
-          "link": "https://www.tilbudsugen.dk/single/11463365",
-          "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
-        },
-        {
-          "query": "kyllingebryst",
           "title": "Madværket, Kyllingebrystfilet",
           "size": "1 bk. af 1 kg.",
           "price": 64.95,
@@ -141,6 +129,18 @@
           "store": "Lidl",
           "dates": "13.09 - 31.12",
           "link": "https://www.tilbudsugen.dk/single/11438173",
+          "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
+        },
+        {
+          "query": "kyllingebryst",
+          "title": "Danpo, Kyllingebrystfilet",
+          "size": "1 bk. af 2.60 kg.",
+          "price": 179.0,
+          "unit_price": 68.85,
+          "unit_base": "kg",
+          "store": "Bilka",
+          "dates": "25.12 - 31.12",
+          "link": "https://www.tilbudsugen.dk/single/11463362",
           "search_link": "https://www.tilbudsugen.dk/offer/kyllingebryst"
         },
         {
@@ -266,7 +266,7 @@
           "unit_base": "kg",
           "store": "Føtex",
           "dates": "01.12 - 31.12",
-          "link": "https://www.tilbudsugen.dk/single/11453772",
+          "link": "https://www.tilbudsugen.dk/single/11437111",
           "search_link": "https://www.tilbudsugen.dk/offer/hakket+oksekød"
         }
       ]
